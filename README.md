@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm darwin-chy 👋
 
-<!--
-**darwin-chy/darwin-chy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Audio & Signal Processing System Architect | 10+ Years Linux C++ | Embedded Acoustics & Edge AI**  
+资深音频与信号处理系统架构师 | 10+年 Linux C++ 架构经验 | 嵌入式声学与端侧 AI 落地
 
-Here are some ideas to get you started:
+Focused on bridging the gap between **acoustic physics** and **industrial-grade embedded systems**—from mathematical modeling and real-time DSP algorithms to low-latency C++ engines on edge hardware (ARM64 / NPU / NEON).  
+专注于打通**声学物理建模**与**工业级嵌入式系统**的工程全链路——覆盖底层算法仿真、超低延迟实时 C++ 引擎及端侧异构算力（ARM64 / NPU / NEON）落地。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Core Competencies / 核心技术栈
+
+*   **Languages & Architecture:** Modern C/C++ (10+ yrs), Python, Lock-free Real-time Audio Pipelines, High-Concurrency System Architecture
+*   **Acoustic & DSP Algorithms:** Active Noise Control (FxLMS / BMD-FxLMS), Phased-Array Beamforming (WFS / ACC / DAS), 3A (AEC / NS / DR), Spatial Audio (HRIR / HOA)
+*   **Embedded & Edge AI:** Embedded Linux (ALSA / TDM), RK3576 (CPU NEON + NPU Heterogeneous Acceleration), Qualcomm Platforms, Demucs Real-time Stem Separation
+*   **Tools & Frameworks:** JUCE, CMake, PyTorch / ONNX, Acoustic Measurement & Calibration
+
+---
+
+### 🚀 Featured Acoustic Engineering Matrix / 核心声学工程矩阵
+
+> *Note: To respect IP boundaries, repositories below focus on personal research, architecture designs, C++ API interfaces, and benchmark reports.*  
+> *注：以下仓库均聚焦个人算法研究、系统架构设计、脱敏 C++ 接口规范及实测性能报告。*
+
+| Project / 项目 | Domain / 领域 | Core Highlights / 核心亮点 |
+| :--- | :--- | :--- |
+| **[SpatialField-Architect-ANC](./SpatialField-Architect-ANC)** | Digital Twin & ANC<br>声学数字孪生与主动降噪 | Closed-space acoustic modeling & Sim-to-Real ANC validation pipeline; ultra-low-latency C++ adaptive filtering engine.<br>封闭空间声场建模与 Sim-to-Real 主动降噪闭环；超低延迟 C++ 自适应滤波引擎。 |
+| **[EdgeAI-SpatialAudio-SDK](./EdgeAI-SpatialAudio-SDK)** | Edge AI & Spatial Audio<br>端侧 AI 分轨与空间渲染 | Real-time 6-stem AI audio separation (Demucs) & 7.1.4 / HRIR spatial rendering C++ SDK on RK3576 (RTF < 0.9 via NEON + NPU).<br>基于 RK3576（NEON + NPU 异构加速）的实时 6 轨 AI 分离与空间音频渲染 C++ SDK（RTF < 0.9）。 |
+| **[PhasedArray-DSP-Engine](./PhasedArray-DSP-Engine)** | Phased-Array & Real-time DSP<br>相控阵与多通道实时引擎 | Multi-channel synchronized Linux C++ convolution & routing architecture for WFS / ACC beamforming with click-free cross-fade.<br>面向 WFS / ACC 波束成形的 Linux C++ 多通道同步卷积与无爆音切换路由架构。 |
+
+---
+
+### 📄 Publications & Research / 学术与研究方向
+
+*   **Active Noise Control:** Research on improved FxLMS algorithms (BMD-FxLMS) with physical acoustic testbed verification (*SCI Manuscript Under Review / In Preparation*).
+*   **AI + Spatial Audio:** Exploring real-time music stem separation combined with Higher-Order Ambisonics (HOA) for next-gen immersive audio rendering.
