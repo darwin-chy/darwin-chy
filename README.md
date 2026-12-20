@@ -33,7 +33,6 @@ Focused on bridging the gap between **acoustic physics** and **industrial-grade 
 ### 📚 Technical Writing & Engineering Notes / 技术笔记与工程博客
 
 *   **[Acoustics-and-DSP-Notes](https://github.com/darwin-chy/Acoustics-and-DSP-Notes)** — 30+ technical notes, simulations, and embedded benchmarks covering spatial acoustics, ANC, speech front-end (3A), wavelet/vibration DSP, and applied deep learning.<br>持续更新的 30+ 篇声学与信号处理技术笔记、算法仿真及嵌入式实测记录，涵盖空间声场、主动降噪（ANC）、语音前端（3A）、小波/振动分析及深度学习实践。
-    *   *Featured / 精选*：[Long FIR Partitioned Convolution on RK3576](https://github.com/darwin-chy/Acoustics-and-DSP-Notes/blob/main/acoustics/embedded_long_fir_partitioned_convolution.md) · [WFS / ACC / IWS Sound Zones](https://github.com/darwin-chy/Acoustics-and-DSP-Notes/blob/main/acoustics/spatial_wfs_acc_iws_sound_zones.md) · [Acoustic Simulation: GA / FEM / BEM](https://github.com/darwin-chy/Acoustics-and-DSP-Notes/blob/main/acoustics/sim_acoustic_ga_fem_bem.md) · [ANC Secondary Path Modeling](https://github.com/darwin-chy/Acoustics-and-DSP-Notes/blob/main/acoustics/anc_secondary_path_modeling.md)
 
 ---
 
