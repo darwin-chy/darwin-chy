@@ -10,8 +10,9 @@ Focused on bridging the gap between **acoustic physics** and **industrial-grade 
 
 ### 🛠️ Core Competencies / 核心技术栈
 
-*   **Languages & Architecture:** Modern C/C++ (10+ yrs), Python, Lock-free Real-time Audio Pipelines, High-Concurrency System Architecture
+*   **Languages & Architecture:** Modern C/C++ (10+ yrs), Python, Lock-free Real-time Audio Pipelines, Cross-Platform SDK Design
 *   **Acoustic & DSP Algorithms:** Active Noise Control (FxLMS / BMD-FxLMS), Phased-Array Beamforming (WFS / ACC / DAS), 3A (AEC / NS / DR), Spatial Audio (HRIR / HOA)
+*   **Multimedia & High-Concurrency Systems:** 7 yrs in large-scale live/VOD video streaming systems (core developer & subsystem architect; 20M DAU, 150M daily plays), real-time media pipelines & low-latency streaming
 *   **Embedded & Edge AI:** Embedded Linux (ALSA / TDM), RK3576 (CPU NEON + NPU Heterogeneous Acceleration), Qualcomm Platforms, Demucs Real-time Stem Separation
 *   **Tools & Frameworks:** JUCE, CMake, PyTorch / ONNX, Acoustic Measurement & Calibration
 
